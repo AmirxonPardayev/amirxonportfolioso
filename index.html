@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" href="./log.png" type="image/x-icon" />
+  <title>Amirxon</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="sweetalert2.min.css">
+</head>
+
+<body>
+  <header class="active">
+    <a href="#" class="logo">Amirxon.</a>
+
+    <i class="fa-solid fa-bars" id="menu-icon"></i>
+    <nav>
+      <a href="#" class="active">Asosiy sahifa</a>
+      <a href="#">Mening tajribam</a>
+      <a href="#">Loyihalarim</a>
+      <a href="#">Sinfim</a>
+      <a href="#">Bog'lanish</a>
+    </nav>
+  </header>
+
+  <div class="bars-box">
+    <div class="bar" style="--i: 6"></div>
+    <div class="bar" style="--i: 5"></div>
+    <div class="bar" style="--i: 4"></div>
+    <div class="bar" style="--i: 3"></div>
+    <div class="bar" style="--i: 2"></div>
+    <div class="bar" style="--i: 1"></div>
+  </div>
+
+  <section class="home active">
+    <div class="home-detail">
+      <h1>Amirxon</h1>
+      <h2>
+        Men
+        <span style="--i: 4" data-text="Dasturchiman">Dasturchiman</span>
+        <span style="--i: 3" data-text="Dizayner">Dizaynerman</span>
+        <span style="--i: 2" data-text="O'quvchiman">O'quvchiman</span>
+        <span style="--i: 1" data-text="Frontend Dasturchisiman">Frontend Dasturchisiman</span>
+      </h2>
+      <p>
+        Men Amirxon, yosh va iqtidorli dasturchiman. Yangi texnologiyalarni
+        o'rganish va ularni real loyihalarda qo'llashdan zavqlanaman. O'z
+        ustimda ishlash va doimiy rivojlanish mening asosiy maqsadlarimdan
+        biridir.
+      </p>
+      <div class="btn-sci">
+        <div class="sci">
+          <a href="https://github.com/"><i class="bx bxl-github"></i></a>
+          <a href="https://t.me/zxc_amor"><i class="bx bxl-telegram"></i></a>
+          <a href="https://www.youtube.com/@pdpmaktabiS"><i class="bx bxl-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="home-img">
+      <div class="img-box">
+        <div class="senior-animate">
+            <img src="./ozim.jpg" alt="Amirxon portreti">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="haqimda" class="resume">
+    <div class="resume-container">
+      <div class="resume-box">
+        <h2>Nega aynan men?</h2>
+        <p>
+          Men kreativ va o'rganishga chanqoqman. Mijozlar ehtiyojini tushunib,
+          eng yaxshi natijani taqdim etaman.
+        </p>
+        <button class="resume-btn">Men haqimda</button>
+        <button class="resume-btn">Qobilyatlar</button>
+      </div>
+
+      <div class="resume-box">
+        <div class="resume-detail experience active">
+          <h2 class="heading">Mening <span> tajribam</span></h2>
+          <div class="resume-list">
+            <div class="resume-item">
+              <p class="year">2026 - Hozirda</p>
+              <h3>O'quvchi</h3>
+              <p class="company">PDP School</p>
+              <p>
+                Chet tillarni o'rganish va amaliy tajriba orttirish bilan
+                shug'ullanaman.
+              </p>
+            </div>
+
+            <div class="resume-item">
+              <p class="year">2025 - 2026</p>
+              <h3>Junior Dasturchi</h3>
+              <p class="company">Frontend</p>
+              <p>
+                Dasturlash loyihalarida ishtirok etib, kod sifatini oshirishga
+                hissa qo'shaman.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="resume-detail skills">
+          <h2 class="heading">Mening <span> qobilyatlarim</span></h2>
+          <p>
+            Ushbu texnologiyalar yordamida zamonaviy, responsiv va estetik
+            jozibador veb-saytlarni yaratishga intilaman.
+          </p>
+          <swiper-container class="resume-list" class="mySwiper" pagination="true" pagination-clickable="true"
+            slides-per-view="4" centered-slides="true" space-between="30" grab-cursor="true">
+            <swiper-slide class="resume-item">
+              <i class="bx bxl-html5"></i>
+              <span>HTML</span>
+            </swiper-slide>
+            <swiper-slide class="resume-item">
+              <i class="bx bxl-css3"></i>
+              <span>CSS</span>
+            </swiper-slide>
+            <swiper-slide class="resume-item">
+              <i class="bx bxl-bootstrap"></i>
+              <span>BOOTSTRAP</span>
+            </swiper-slide>
+            <swiper-slide class="resume-item">
+              <i class="bx bxl-javascript"></i>
+              <span>JavaScript</span>
+            </swiper-slide>
+            <swiper-slide class="resume-item">
+              <i class="bx bxl-figma"></i>
+              <span>Figma</span>
+            </swiper-slide>
+          </swiper-container>
+        </div>
+
+        <div class="resume-detail about">
+          <h2 class="heading">Men <span> Haqimda</span></h2>
+          <div class="r-list-flx">
+            <div class="resume-list">
+              <div class="resume-item">
+                <p>Ism <span>Amirxon</span></p>
+              </div>
+              <div class="resume-item">
+                <p>Yosh <span>14 da</span></p>
+              </div>
+              <div class="resume-item">
+                <p>Millati <span>Uzbek</span></p>
+              </div>
+              <div class="resume-item">
+                <p>Tajriba <span>1 years</span></p>
+              </div>
+            </div>
+            <div class="resume-list">
+              <div class="resume-item">
+                <p>Tel: <span>+998 93 814 06 22</span></p>
+              </div>
+              <div class="resume-item">
+                <p>Email: <span>pardayevamirxon33@gmail.com</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services">
+
+    <h2 class="heading">Ohirgi <span>Loyihalarim</span></h2>
+    <div class="portfolio-container">
+      <div class="portfolio-box">
+        <div class="portfolio-detail active">
+          <p class="numb">01</p>
+          <h3>Movie</h3>
+          <p>Movie — bu yerda siz zerikkaningizda kirib, eski kinolar
+            ichidan xohlaganingizni tanlab ko'rishingiz mumkin.</p>
+          <div class="tech">
+            <p>HTML, CSS, JavaScript</p>
+          </div>
+
+          <div class="live-github">
+            <a href="https://movieamirxon2012.netlify.app/" target="_blank"><i class="bx bx-left-arrow-alt"></i>
+              <span>Live Project</span></a>
+            <a href="#"><i class="bx bxl-github"></i><span>Github Repository</span></a>
+          </div>
+        </div>
+        <div class="portfolio-detail">
+          <p class="numb">02</p>
+          <h3>Trafalgar</h3>
+          <p>
+            Trafalgar - bu HTML va CSS orqali qilingan
+            website u sayt dizayn uchun qilingan.
+          </p>
+          <div class="tech">
+            <p>HTML, CSS</p>
+          </div>
+          <div class="live-github">
+            <a href="https://trafalgaruzpdp.netlify.app/" target="_blank"><i class="bx bx-left-arrow-alt"></i>
+              <span>Live Project</span></a>
+            <a href="#"><i class="bx bxl-github"></i><span>Github Repository</span></a>
+          </div>
+        </div>
+        <div class="portfolio-detail">
+          <p class="numb">03</p>
+          <h3>Codai</h3>
+          <p>
+            Codai - keng turdagi mahsulotlarni qulay narxlarda taklifqiluvchi
+            onlayn do'kon. Xaridorlar yetkazib berish va chegirmalardan
+            foydalanishlari mumkin.
+          </p>
+          <div class="tech">
+            <p>HTML, CSS, JavaScript</p>
+          </div>
+          <div class="live-github">
+            <a href="http://codaishop.shop" target="_blank"><i class="bx bx-left-arrow-alt"></i>
+              <span>Live Project</span></a>
+            <a href="#"><i class="bx bxl-github"></i><span>Github Repository</span></a>
+          </div>
+        </div>
+        <div class="portfolio-detail">
+          <p class="numb">04</p>
+          <h3>Emoji</h3>
+          <p>
+            Emoji - bu shunday saytki bu yerda animatsiyalar ishlatganmiz va u yerda JS ishlatganmiz.
+          </p>
+          <div class="tech">
+            <p>HTML, CSS, JavaScript</p>
+          </div>
+          <div class="live-github">
+            <a href="https://netlifyamirxon2012.netlify.app/" target="_blank"><i class="bx bx-left-arrow-alt"></i>
+              <span>Live Project</span></a>
+            <a href="#"><i class="bx bxl-github"></i><span>Github Repository</span></a>
+          </div>
+        </div>
+        <div class="portfolio-detail">
+          <p class="numb">05</p>
+          <h3>Clersky</h3>
+          <p>
+            Clersky - bu faqat dizayn uchun qilingan sayt bo'lip buni bizlar CSSdan JSga o'tishdan oldin qilganman.
+          </p>
+          <div class="tech">
+            <p>HTML, CSS</p>
+          </div>
+          <div class="live-github">
+            <a href="https://clersky-amirxon2012.netlify.app/" target="_blank"><i class="bx bx-left-arrow-alt"></i>
+              <span>Live Project</span></a>
+            <a href="#" target="_blank"><i class="bx bxl-github"></i><span>Github Repository</span></a>
+          </div>
+        </div>
+        <div class="portfolio-detail">
+          <p class="numb">06</p>
+          <h3>Register/Login</h3>
+          <p>
+            Register/Login - bu Uzum sayti yoki bir xil saytlarda bo'lgan register qilingan.
+          </p>
+          <div class="tech">
+            <p>HTML, CSS, JavaScript</p>
+          </div>
+          <div class="live-github">
+            <a href="https://registeramirxon.netlify.app/" target="_blank"><i class="bx bx-left-arrow-alt"></i>
+              <span>Live Project</span></a>
+            <a href="#" target="_blank"><i class="bx bxl-github"></i><span>Github Repository</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-box">
+        <div class="portfolio-carousel">
+          <div class="img-slide">
+            <div class="img-item">
+              <img src="./loyihalar/movies.png" alt="" />
+            </div>
+            <div class="img-item">
+              <img src="./loyihalar/trafalgar.png" alt="" />
+            </div>
+            <div class="img-item">
+              <img src="./loyihalar/codai .png" alt="" />
+            </div>
+            <div class="img-item">
+              <img src="./loyihalar/emoji.png" alt="" />
+            </div>
+            <div class="img-item">
+              <img src="./loyihalar/clersky.png" alt="" />
+            </div>
+            <div class="img-item">
+              <img src="./loyihalar/Form validation.png" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="navigation">
+          <button class="arrow-left disabled">
+            <i class="bx bx-chevron-left"></i>
+          </button>
+          <button class="arrow-right">
+            <i class="bx bx-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+    <h2 class="heading">Mening <span>Loyihalarim</span></h2>
+    <div class="services-container">
+      <div class="services-container">
+        <div class="services-box">
+          <img src="./loyihalar/Form validation.png" alt="">
+          <div class="icon">
+            <i class="bx bx-code-alt"></i>
+            <a href="https://registeramirxon.netlify.app/" target="_blank"><i class="bx bx-arrow-back"></i></a>
+          </div>
+          <h3>Register/Login</h3>
+        </div>
+
+        <div class="services-box">
+          <img src="./loyihalar/pokemon.png" alt="">
+          <div class="icon">
+            <i class="bx bxs-paint"></i>
+            <a href="https://pokemonamirxon.netlify.app/" target="_blank"><i class="bx bx-arrow-back"></i></a>
+          </div>
+          <h3>Pokemon</h3>
+        </div>
+
+        <div class="services-box">
+          <img src="./loyihalar/emoji.png" alt="">
+          <div class="icon">
+            <i class='bx bx-palette'></i>
+            <a href="https://netlifyamirxon2012.netlify.app/" target="_blank"><i class="bx bx-arrow-back"></i></a>
+          </div>
+          <h3>Emoji</h3>
+
+        </div>
+
+        <div class="services-box">
+          <img src="./loyihalar/movies.png" alt="">
+          <div class="icon">
+            <i class='bx bx-trending-up'></i>
+            <a href="https://movieamirxon2012.netlify.app/" target="_blank"><i class="bx bx-arrow-back"></i></a>
+          </div>
+          <h3>Movies</h3>
+
+        </div>
+
+        <div class="services-box">
+          <img src="./loyihalar/todo list.png" alt="">
+          <div class="icon">
+            <i class='bx bx-slideshow'></i>
+            <a href="https://todolistamirxon.netlify.app/" target="_blank"><i class="bx bx-arrow-back"></i></a>
+          </div>
+          <h3>TODO List</h3>
+
+        </div>
+
+        <div class="services-box">
+          <img src="./loyihalar/admin panel.png" alt="">
+          <div class="icon">
+            <i class='bx bx-camera'></i>
+            <a href="https://adminpanelamirxon.netlify.app/" target="_blank"><i class="bx bx-arrow-back"></i></a>
+          </div>
+          <h3>Admin Panel</h3>
+
+        </div>
+
+        <div class="services-box">
+          <img src="./loyihalar/codai .png" alt="">
+          <div class="icon">
+            <i class='bx bx-camera'></i>
+            <a href="http://codaishop.shop" target="_blank"><i class="bx bx-arrow-back"></i></a>
+          </div>
+          <h3>Codeai</h3>
+
+        </div>
+
+        <div class="services-box">
+          <img src="./loyihalar/trafalgar.png" alt="">
+          <div class="icon">
+            <i class='bx bx-trending-up'></i>
+            <a href="https://trafalgaruzpdp.netlify.app/" target="_blank"><i class="bx bx-arrow-back"></i></a>
+          </div>
+          <h3>Trafalgar</h3>
+
+        </div>
+
+  </section>
+
+  <section class="classroom">
+
+    <h2 class="heading">Bizning <span>Sinf</span></h2>
+
+    <div class="group-photo">
+      <img src="./sinf/Hamma.JPG" alt="Bizning jamoa">
+      <div class="overlay">
+        <h3>Bizning Sinf</h3>
+        <p>Birgalikda o'rganamiz va rivojlanamiz</p>
+      </div>
+    </div>
+
+    <h2 class="heading">Mening <span>Do'stlarim</span></h2>
+
+
+    <div class="class-container">
+
+      <div class="student-card">
+        <img src="./sinf/Umidjon.JPG" alt="">
+        <div class="info">
+          <h3>Umidjon</h3>
+          <p>Backend Developer</p>
+        </div>
+      </div>
+
+      <div class="student-card">
+        <img src="./sinf/Baxtiyor.JPG" alt="">
+        <div class="info">
+          <h3>Baxtiyor</h3>
+          <p>UI/UX Designer</p>
+        </div>
+      </div>
+
+      <div class="student-card">
+        <img src="./sinf/Jaloliddin.JPG" alt="">
+        <div class="info">
+          <h3>Jaloliddin</h3>
+          <p>Frontend Developer</p>
+        </div>
+      </div>
+
+      <div class="student-card">
+        <img src="./sinf/Kozim.JPG" alt="">
+        <div class="info">
+          <h3>Kozim</h3>
+          <p>UI/UX Designer</p>
+        </div>
+      </div>
+
+      <div class="student-card">
+        <img src="./sinf/Akbarjon.JPG" alt="">
+        <div class="info">
+          <h3>Akbarjon</h3>
+          <p>JavaScript Developer</p>
+        </div>
+      </div>
+
+      <div class="student-card">
+        <img src="./sinf/Doniyor.JPG" alt="">
+        <div class="info">
+          <h3>Islom</h3>
+          <p>UI/UX Designer</p>
+        </div>
+      </div>
+
+      <div class="student-card">
+        <img src="./sinf/Muhammadbobur.JPG" alt="">
+        <div class="info">
+          <h3>Muhammadbobur</h3>
+          <p>JavaScript Developer</p>
+        </div>
+      </div>
+
+      <div class="student-card">
+        <img src="./sinf/Nurmuhammad.JPG" alt="">
+        <div class="info">
+          <h3>Nurmuhammad</h3>
+          <p>UI/UX Developer</p>
+        </div>
+      </div>
+
+      <div class="student-card">
+        <img src="./sinf/Yusufbek.JPG" alt="">
+        <div class="info">
+          <h3>Yusufbek</h3>
+          <p>Frontend Developer</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="contact-container">
+      <div class="contact-box">
+        <h2>Keling hamkorlikda ishlaymiz</h2>
+        <p class="desc">
+          Kelajakdagi loyihalar uchun birga ishlaymiz va yangi yutuqlarga
+          erishamiz!
+        </p>
+        <div class="contact-detail">
+          <i class="bx bxs-phone"></i>
+          <div class="detail">
+            <p>Tel</p>
+            <p>+998 93 814 06 22</p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <i class="bx bxs-envelope"></i>
+          <div class="detail">
+            <p>Email</p>
+            <p>pardayevamirxon33@gmail.com</p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <i class="bx bxs-map"></i>
+          <div class="detail">
+            <p>Manzil</p>
+            <p>Uzbekistan, Tashkent</p>
+          </div>
+        </div>
+      </div>
+      <div class="contact-box">
+        <form action="" class="form">
+          <h2 class="heading">Menga <span>Bog'lanish!</span></h2>
+          <div class="field-box">
+            <input type="text" placeholder="Ism" class="name" required />
+            <input type="email" placeholder="Email Address" class="email" />
+            <input type="tel" placeholder="Telefon Raqam" class="phone" required />
+            <input type="text" placeholder="Sarlavha" class="sarlavha" required />
+            <textarea name="" id="" placeholder="Sizning izohingiz" class="textarea" required></textarea>
+          </div>
+          <button type="submit" class="btn">Habarni yuborish</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <script src="sweetalert2.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
+
+  <script src="./js.js"></script>
+</body>
+
+</html>
